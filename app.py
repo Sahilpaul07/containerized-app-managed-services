@@ -14,7 +14,7 @@ def home():
             <h1>Welcome to My Cloud Project!</h1>
             <h2>Deployed with Docker and AWS</h2>
             <p>Persevex Cloud Computing Project</p>
-            <p>Version: V1</p>
+            <p>Version: V2</p>
         </body>
     </html>
     """
